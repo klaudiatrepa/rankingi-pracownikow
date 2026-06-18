@@ -27,6 +27,7 @@ java -jar reporter-1.0-jar-with-dependencies.jar
 Podaj ścieżkę do katalogu z danymi: /Users/klaudia/Desktop/reporter-dane
 ```
 ![wykonany_program](image.png)
+
 ## Struktura katalogów z danymi
 
 Program oczekuje następującej struktury — pliki `.xls` pogrupowane według roku i miesiąca:
